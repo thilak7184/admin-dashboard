@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">📊</div>
+        <div class="logo-text">AdminPro</div>
+      </div>
+
+      <nav class="nav">
+        <div class="nav-section">
+          <div class="nav-label">Main</div>
+          <div class="nav-item active"><span class="nav-icon">📊</span> Dashboard</div>
+          <div class="nav-item"><span class="nav-icon">📈</span> Analytics</div>
+          <div class="nav-item"><span class="nav-icon">💰</span> Revenue</div>
+        </div>
+      </nav>
+
+      <div class="sidebar-profile">
+        <div class="profile-avatar">TK</div>
+        <div class="profile-info">
+          <div class="profile-name">Thilak Kumar</div>
+          <div class="profile-role">Admin</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <header class="header">
+        <div class="header-left">
+          <h1>Dashboard</h1>
+          <p>Welcome back, Thilak!</p>
+        </div>
+      </header>
+
+      <div class="content">
+
+        <!-- STATS -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon purple">👥</div>
+              <span class="stat-trend trend-up">↑ 12%</span>
+            </div>
+            <div class="stat-value">2,543</div>
+            <div class="stat-label">Total Users</div>
+          </div>
+        </div>
+
+        <!-- CHART -->
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title">Weekly Sales</div>
+          </div>
+          <div class="bar-chart" id="bar-chart"></div>
+        </div>
+
+        <!-- TABLE -->
+        <div class="table-card">
+          <div class="table-header">
+            <div class="table-title">Recent Users</div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Joined</th>
+              </tr>
+            </thead>
+            <tbody id="users-table"></tbody>
+          </table>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
